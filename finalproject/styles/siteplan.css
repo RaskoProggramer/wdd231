@@ -1,0 +1,189 @@
+
+/* =========================
+   COLOR VARIABLES
+========================= */
+:root {
+    --primary-color: #08381b;
+    --secondary-color: #6829de;
+    --accent-color: #ddb619;
+    --text-color: #060706;
+    --light-color: #e4d8d8;
+    --white-color: #FFFFFF;
+    --border-color: #a00d0d;
+}
+
+/* =========================
+   GENERAL STYLING
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--light-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* =========================
+   HEADER
+========================= */
+header {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 3rem 1rem;
+    border-bottom: 6px solid var(--accent-color);
+}
+
+header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 0.5rem;
+    letter-spacing: 2px;
+}
+
+header p {
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+main {
+    max-width: 1000px;
+    width: 90%;
+    margin: 2.5rem auto;
+}
+
+section {
+    background-color: var(--white-color);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 12px;
+    border-left: 6px solid var(--secondary-color);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+    color: var(--primary-color);
+    font-size: 1.7rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--accent-color);
+}
+
+section h3 {
+    color: var(--secondary-color);
+    margin: 1.5rem 0 1rem;
+    font-size: 1.2rem;
+}
+
+section p {
+    margin-bottom: 1rem;
+}
+
+/* =========================
+   LISTS
+========================= */
+section ul {
+    padding-left: 1.5rem;
+}
+
+section li {
+    margin-bottom: 0.7rem;
+    padding-left: 0.3rem;
+}
+
+section li::marker {
+    color: var(--secondary-color);
+}
+
+/* =========================
+   WIREFRAMES
+========================= */
+section img {
+    width: 100%;
+    max-width: 750px;
+    margin: 1rem auto 2rem;
+    border: 3px solid var(--border-color);
+    border-radius: 8px;
+    padding: 0.5rem;
+    background-color: var(--light-color);
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 1.5rem;
+    border-top: 5px solid var(--accent-color);
+}
+
+footer p {
+    margin: 0.4rem 0;
+    font-size: 0.9rem;
+}
+
+/* =========================
+   TABLET AND DESKTOP
+========================= */
+@media screen and (min-width: 650px) {
+    header {
+        padding: 4rem 2rem;
+    }
+
+    header h1 {
+        font-size: 3.5rem;
+    }
+
+    main {
+        width: 85%;
+    }
+
+    section {
+        padding: 2.5rem;
+    }
+
+    section h2 {
+        font-size: 2rem;
+    }
+}
+
+/* =========================
+   SMALL MOBILE SCREENS
+========================= */
+@media screen and (max-width: 400px) {
+    header h1 {
+        font-size: 2.1rem;
+    }
+
+    header p {
+        font-size: 0.95rem;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    section {
+        padding: 1.2rem;
+    }
+
+    section h2 {
+        font-size: 1.4rem;
+    }
+}
