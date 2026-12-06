@@ -23,8 +23,12 @@
     }
 
     .navigation a.current {
-    border-left: none;
-    border-bottom: 4px solid var(--secondary-color);
+        border-left: none;
+        border-bottom: 4px solid var(--secondary-color);
+    }
+
+    .navigation a {
+        border: none;
     }
 
     .directory {
@@ -34,10 +38,6 @@
     .directory.list-view {
         display: flex;
         flex-direction: column;
-    }
-
-    .navigation a {
-        border: none;
     }
 
     .directory {

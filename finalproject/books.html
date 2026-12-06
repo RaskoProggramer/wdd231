@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mind Grade | Home</title>
+    <meta name="author" content="Mpho Rakgope">
+    <meta name="description" content="Mind-Grade is a book club website where readers can discover books, explore popular titles, and join discussions.">
+    <meta property="og:description" content="Mind-Grade is a book club website where readers can discover books, explore popular titles, and join discussions.">
+    <meta property="og:title" content="Mind Grade | Home">
+    <meta property="og:image" content="https://raskoproggramer.github.io/wdd231/images/mind-grade-logo.jpg">
+    <meta property="og:url" content="https://raskoproggramer.github.io/wdd231/finalproject/index.html">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <script src="scripts/dates.js" defer></script>
+    <script src="scripts/navigation.js" defer></script>
+    <script type="module" src="scripts/books.mjs"></script>
+</head>
+<body>
+    <header>
+        <img src="images/site-logo.png" alt="site logo" width="16" height="16">
+        <span>Mind Grade</span>
+        <button id="ham-btn" class="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-bar"></button>
+    </header>
+    <nav id="nav-bar" class="navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="current"><a href="books.html" aria-current="page">Books</a></li>
+            <li><a href="join-club.html">Join Club</a></li>
+        </ul>
+    </nav>
+    <main>
+
+<section class="books-section">
+    <h1>Explore Our Books</h1>
+    <p class="section-intro">
+        Discover your next favourite read and explore books
+        recommended by our reading community.
+    </p>
+
+    <form id="search-form" class="search-form">
+        <label for="book-search">Search for a book</label>
+        <div class="search-controls">
+            <input
+                type="search"
+                id="book-search"
+                placeholder="Enter book title or author..."
+                required
+            >
+            <button type="submit">Search</button>
+        </div>
+    </form>
+
+    <p id="book-status" aria-live="polite"></p>
+
+    <div id="book-grid" class="book-grid">
+        <!-- Books will be inserted here using JavaScript -->
+    </div>
+    <div class="load-more-container">
+    <button id="load-more" type="button">
+        Load More Books
+    </button>
+</div>
+</section>
+
+    </main>
+    <footer>
+        <div class="social">
+            <a href="https://www.facebook.com/mpho.rakgope.2025" target="_blank"><img src="images/facebook.svg" alt="Facebook" height="16" width="16"></a>
+            <a href="https://github.com/RaskoProggramer" target="_blank"><img src="images/github.svg" alt="Github" height="16" width="16"></a>
+            <a href="https://www.linkedin.com/in/rakgopempho/" target="_blank"><img src="images/linkedin.svg" alt="LinkedIn" height="16" width="16"></a>
+        </div>
+        <div class="footer-info">
+            <p>WDD231 Class Project</p>
+            <p>Mpho Rakgope</p>
+            <p>© <span id="currentyear"></span> Ekhuruleni Chamber of Commerce</p>
+            <p><span id="lastupdated"></span></p>
+        </div>
+    </footer>
+</body>
+</html>

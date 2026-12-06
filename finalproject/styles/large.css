@@ -1,0 +1,287 @@
+
+@media screen and (min-width: 764px) {
+
+    /* HEADER */
+    header {
+        grid-template-columns: 24px auto;
+    }
+
+    .hamburger {
+        display: none;
+    }
+
+    /* NAVIGATION */
+    .navigation {
+        display: block;
+        border-bottom: solid 1px var(--border-color);
+    }
+
+    .navigation ul {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        width: 100%;
+        margin: 0 auto;
+        padding: 0;
+        list-style: none;
+        text-align: center;
+    }
+
+    .navigation li {
+        width: 100%;
+    }
+
+    .navigation a {
+        display: block;
+        border: none;
+        padding: 1rem;
+    }
+
+    .navigation a[aria-current="page"] {
+        border-bottom: 4px solid var(--secondary-color);
+    }
+
+    /* MAIN CONTENT */
+    main {
+        padding: 3rem 2rem;
+    }
+
+    h1 {
+        font-size: 2.8rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    /* HERO SECTION */
+    .hero {
+        min-height: 620px;
+        padding: 5rem 3rem;
+        background-position: center;
+    }
+
+    .hero-content {
+        max-width: 850px;
+    }
+
+    .hero h1 {
+        font-size: 3.8rem;
+        line-height: 1.2;
+    }
+
+    .hero-content > p:not(.hero-tagline) {
+        font-size: 1.15rem;
+        max-width: 700px;
+        margin: 1.5rem auto 2.5rem;
+    }
+
+    .hero-button {
+        padding: 1rem 2.5rem;
+        font-size: 1.05rem;
+    }
+
+    /* HOMEPAGE FEATURED BOOKS */
+    .featured-books {
+        padding: 5rem 2rem;
+    }
+
+    .featured-books h2 {
+        font-size: 2.4rem;
+    }
+
+    .section-intro {
+        max-width: 650px;
+        margin: 1rem auto 3rem;
+        font-size: 1.05rem;
+    }
+
+    .book-highlights {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 2rem;
+        max-width: 1200px;
+        margin: 2rem auto;
+    }
+
+    .featured-books .book-card {
+        padding: 2rem;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .featured-books .book-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    }
+
+    .featured-books .book-card img {
+        max-width: 200px;
+        height: 270px;
+    }
+
+    .featured-books .book-card h3 {
+        font-size: 1.25rem;
+    }
+
+    .featured-books .book-card p {
+        font-size: 1rem;
+    }
+
+    .book-details,
+    #refresh-books {
+        font-size: 1rem;
+        padding: 0.85rem 1.5rem;
+    }
+
+    /* BOOK MODAL */
+    .book-modal {
+        width: min(600px, 80%);
+    }
+
+    .modal-content {
+        padding: 3rem;
+    }
+
+    #modal-book-content h2 {
+        font-size: 1.8rem;
+    }
+
+    #modal-book-content p {
+        font-size: 1.05rem;
+    }
+
+    .modal-close {
+        font-size: 2.2rem;
+    }
+
+    /* BOOKS PAGE */
+    /* BOOKS PAGE - LARGE SCREEN */
+    .books-section {
+        max-width: 1500px;
+        margin: 0 auto;
+        padding: 3rem 2rem;
+    }
+
+    .books-section h1 {
+        font-size: 2.8rem;
+        text-align: center;
+    }
+
+    .book-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 2rem;
+        max-width: 1400px;
+        margin: 3rem auto;
+    }
+
+    /* BOOK CARD */
+    .books-section .book-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        background-color: var(--white-color);
+        padding: 1.5rem;
+        border-radius: var(--border-radius);
+        box-shadow: var(--shadow);
+        gap: 1rem;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .books-section .book-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+    }   
+
+    /* BOOK COVER */
+    .books-section .book-card img {
+        display: block;
+        width: 100%;
+        max-width: 200px;
+        height: 270px;
+        object-fit: contain;
+        margin: 0 auto;
+    }
+
+    /* BOOK DETAILS */
+    .books-section .book-details {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        flex: 1;
+        width: 100%;
+        gap: 0.8rem;
+    }
+
+    .books-section .book-details h2 {
+        font-size: 1.2rem;
+        line-height: 1.4;
+        color: var(--primary-color);
+        margin: 0;
+    }
+
+    .books-section .book-details p {
+        font-size: 0.95rem;
+        line-height: 1.6;
+        margin: 0;
+    }
+
+    /* PREVIEW LINK */
+    .books-section .book-details a {
+        display: inline-block;
+        margin-top: auto;
+        padding: 0.8rem 1.5rem;
+        background-color: var(--primary-color);
+        color: var(--white-color);
+        border-radius: var(--border-radius);
+        text-decoration: none;
+        font-weight: bold;
+        transition: background-color 0.3s ease;
+    }
+
+    .books-section .book-details a:hover {
+        background-color: var(--secondary-color);
+    }
+
+    /* LOAD MORE BUTTON */
+    #load-more {
+        display: block;
+        max-width: 250px;
+        width: 100%;
+        margin: 3rem auto;
+        padding: 1rem 1.5rem;
+        font-size: 1rem;
+    }
+
+    /* JOIN FORM */
+    .join-section {
+        max-width: 850px;
+        padding: 4rem 2rem;
+        margin: 0 auto;
+    }
+
+    .join-heading h1 {
+        font-size: 2.8rem;
+    }
+
+    #join-form {
+        padding: 2.5rem;
+    }
+
+    #join-form fieldset {
+        padding: 1.5rem;
+    }
+
+    .join-submit {
+        max-width: 300px;
+        margin: 2rem auto 0;
+    }
+
+    /* FOOTER */
+    footer {
+        padding: 2rem max(3rem, calc((100% - 1200px) / 2));
+    }
+
+    .footer-info p {
+        font-size: 1rem;
+    }
+}

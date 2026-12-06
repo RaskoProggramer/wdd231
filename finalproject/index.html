@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mind Grade | Home</title>
+    <meta name="author" content="Mpho Rakgope">
+    <meta name="description" content="Mind-Grade is a book club website where readers can discover books, explore popular titles, and join discussions.">
+    <meta property="og:description" content="Mind-Grade is a book club website where readers can discover books, explore popular titles, and join discussions.">
+    <meta property="og:title" content="Mind Grade | Home">
+    <meta property="og:image" content="https://raskoproggramer.github.io/wdd231/images/mind-grade-logo.jpg">
+    <meta property="og:url" content="https://raskoproggramer.github.io/wdd231/finalproject/index.html">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <script src="scripts/dates.js" defer></script>
+    <script src="scripts/navigation.js" defer></script>
+    <script type="module" src="scripts/home-books.mjs"></script>
+    <script src="scripts/visit-message.js" defer></script>
+</head>
+<body>
+    <header>
+        <img src="images/site-logo.png" alt="site logo" width="16" height="16">
+        <span>Mind Grade</span>
+        <button id="ham-btn" class="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-bar"></button>
+    </header>
+    <nav id="nav-bar" class="navigation">
+        <ul>
+            <li class="current"><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="books.html">Books</a></li>
+            <li><a href="join-club.html">Join Club</a></li>
+        </ul>
+    </nav>
+    <main>
+        <div id="visit-message" class="visit-message" role="status"></div>
+        <section class="hero">
+            <img src="images/hero-image.png" alt="A peaceful reading environment with books" class="hero-image">
+            <div class="hero-content">
+                <p class="hero-tagline">READ. THINK. GROW.</p>
+                <h1>Discover the Power of Reading</h1>
+                <p>
+                    Welcome to Mind Grade, a community of readers
+                    who share ideas, explore stories and grow
+                    through the power of books.
+                </p>
+                <a href="finalproject/index.html" class="hero-button">Join Our Club</a>
+        </div>
+    </section>
+    <section class="featured-books">
+        <h2>Discover Three Books</h2>
+        <p class="section-intro">
+            Explore a random selection of books from our reading collection.
+        </p>
+
+        <p id="home-book-status" aria-live="polite">
+            Finding books for you...
+        </p>
+
+        <div id="home-book-grid" class="book-highlights"></div>
+
+        <button id="refresh-books" type="button">
+            Discover Three More
+        </button>
+    </section>
+
+    <!-- Book details modal -->
+    <dialog id="book-modal" class="book-modal">
+        <div class="modal-content">
+            <button id="close-modal" class="modal-close"
+                    type="button" aria-label="Close book details">
+                &times;
+            </button>
+
+            <div id="modal-book-content"></div>
+        </div>
+    </dialog>
+    </main>
+    <footer>
+        <div class="social">
+            <a href="https://www.facebook.com/mpho.rakgope.2025" target="_blank"><img src="images/facebook.svg" alt="Facebook" height="16" width="16"></a>
+            <a href="https://github.com/RaskoProggramer" target="_blank"><img src="images/github.svg" alt="Github" height="16" width="16"></a>
+            <a href="https://www.linkedin.com/in/rakgopempho/" target="_blank"><img src="images/linkedin.svg" alt="LinkedIn" height="16" width="16"></a>
+        </div>
+        <div class="footer-info">
+            <p>WDD231 Class Project</p>
+            <p>Mpho Rakgope</p>
+            <p>© <span id="currentyear"></span> Ekhuruleni Chamber of Commerce</p>
+            <p><span id="lastupdated"></span></p>
+        </div>
+    </footer>
+</body>
+</html>

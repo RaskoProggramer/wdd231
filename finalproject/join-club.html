@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mind Grade | Home</title>
+    <meta name="author" content="Mpho Rakgope">
+    <meta name="description" content="Mind-Grade is a book club website where readers can discover books, explore popular titles, and join discussions.">
+    <meta property="og:description" content="Mind-Grade is a book club website where readers can discover books, explore popular titles, and join discussions.">
+    <meta property="og:title" content="Mind Grade | Home">
+    <meta property="og:image" content="https://raskoproggramer.github.io/wdd231/images/mind-grade-logo.jpg">
+    <meta property="og:url" content="https://raskoproggramer.github.io/wdd231/finalproject/index.html">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <script src="scripts/dates.js" defer></script>
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/join.js" defer></script>
+</head>
+<body>
+    <header>
+        <img src="images/site-logo.png" alt="site logo" width="16" height="16">
+        <span>Mind Grade</span>
+        <button id="ham-btn" class="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-bar"></button>
+    </header>
+    <nav id="nav-bar" class="navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="books.html">Books</a></li>
+            <li class="current"><a href="join-club.html" aria-current="page">Join Club</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section class="join-section">
+        <div class="join-heading">
+            <p class="join-tagline">READ. THINK. GROW.</p>
+            <h1>Join Our Book Club</h1>
+            <p>
+                Become part of a community that shares ideas,
+                discovers new stories and grows through reading.
+            </p>
+        </div>
+        <form id="join-form" action="thankyou.html" method="get">
+            <fieldset>
+                <legend>Personal Information</legend>
+                <label for="first-name">First Name
+                    <input type="text" id="first-name" name="firstName" autocomplete="given-name" required></label>
+                <label for="last-name">Last Name
+                    <input type="text" id="last-name" name="lastName" autocomplete="family-name" required></label>
+                <label for="email">Email Address
+                <input type="email" id="email" name="email"autocomplete="email" placeholder="example@email.com"
+                    required></label>
+                <label for="phone">Phone Number
+                <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="e.g. 0712345678"></label>
+            </fieldset>
+            <fieldset>
+                <legend>Reading Preferences</legend>
+                <label for="genre">Favourite Book Genre
+                <select id="genre" name="genre" required>
+                    <option value="" disabled selected>
+                        Select your favourite genre
+                    </option>
+                    <option value="fiction">Fiction</option>
+                    <option value="romance">Romance</option>
+                    <option value="mystery">Mystery and Thriller</option>
+                    <option value="fantasy">Fantasy</option>
+                    <option value="biography">Biography</option>
+                    <option value="self-development">Self-development</option>
+                    <option value="business">Business</option>
+                    <option value="history">History</option>
+                    <option value="other">Other</option>
+                </select></label>
+
+                <label for="reading-format">Preferred Reading Format
+                <select id="reading-format" name="readingFormat" required>
+                    <option value="" disabled selected>
+                        Select reading format
+                    </option>
+                    <option value="physical">Physical Books</option>
+                    <option value="ebook">E-books</option>
+                    <option value="audiobook">Audiobooks</option>
+                    <option value="all">All Formats</option>
+                </select></label>
+
+                <label for="reading-frequency">How often do you read?
+                <select id="reading-frequency" name="readingFrequency" required>
+                    <option value="" disabled selected>
+                        Select reading frequency
+                    </option>
+                    <option value="daily">Every day</option>
+                    <option value="weekly">A few times a week</option>
+                    <option value="monthly">A few times a month</option>
+                    <option value="occasionally">Occasionally</option>
+                    <option value="beginner">I am just starting</option>
+                </select></label>
+            </fieldset>
+            <fieldset>
+                <legend>About You</legend>
+                <label for="reason">Why would you like to join Mind Grade?
+                <textarea id="reason" name="reason" rows="5"
+                    placeholder="Tell us a little about your reading goals..."></textarea></label>
+            </fieldset>
+            <label class="agreement">
+                <input type="checkbox" name="agreement" value="yes" required>
+                I agree to be contacted about Mind Grade Book Club activities.
+            </label>
+            <label><input type="hidden" id="timestamp" name="timestamp" value=""></label>
+            <button type="submit"  id="join" class="join-submit">Join Mind Grade</button>
+        </form>
+    </section>
+    </main>
+    <footer>
+        <div class="social">
+            <a href="https://www.facebook.com/mpho.rakgope.2025" target="_blank"><img src="images/facebook.svg" alt="Facebook" height="16" width="16"></a>
+            <a href="https://github.com/RaskoProggramer" target="_blank"><img src="images/github.svg" alt="Github" height="16" width="16"></a>
+            <a href="https://www.linkedin.com/in/rakgopempho/" target="_blank"><img src="images/linkedin.svg" alt="LinkedIn" height="16" width="16"></a>
+        </div>
+        <div class="footer-info">
+            <p>WDD231 Class Project</p>
+            <p>Mpho Rakgope</p>
+            <p>© <span id="currentyear"></span> Ekhuruleni Chamber of Commerce</p>
+            <p><span id="lastupdated"></span></p>
+        </div>
+        </div>
+    </footer>
+</body>
+</html>
