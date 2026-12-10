@@ -6,9 +6,9 @@ const searchForm = document.querySelector("#search-form");
 const searchInput = document.querySelector("#book-search");
 const bookStatus = document.querySelector("#book-status");
 
-const BOOKS_PER_PAGE = 8;
+const BOOKS_PER_PAGE = 12;
 
-let currentSearchTerm = "subject:fiction";
+let currentSearchTerm = "subject:Self-development";
 let currentStartIndex = 0;
 let isLoading = false;
 
